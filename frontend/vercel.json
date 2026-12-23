@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://student-scholarship-main.vercel.app/api/$1"
+    }
+  ]
+}
